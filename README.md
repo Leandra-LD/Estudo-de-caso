@@ -15,5 +15,4 @@ Verificar comportamento com o carrinho vazio:
 Se todos os produtos forem removidos, a seção de resumo exibirá a mensagem “Seu carrinho está vazio.”
 
 
-Ideia de melhoria:
-Adicionar um botão “Esvaziar carrinho” e aplicar destaque visual ao “Produto do Dia” quando ele for adicionado ao carrinho (como um selo ou cor mais vibrante).
+Ideia de melhoria = Adicionar um botão “Esvaziar carrinho” e aplicar destaque visual ao “Produto do Dia” quando ele for adicionado ao carrinho (como um selo ou cor mais vibrante).
